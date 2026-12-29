@@ -1,0 +1,31 @@
+{
+  "file": "Harvest.mp4",
+  "frames": 432,
+  "fps": 24,
+  "seconds": 18.0,
+  "h264": "yuv420p",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "audio_streams": 0,
+  "continuous_pts": true,
+  "bits_per_second": 6046316,
+  "first_keyframes": [
+    1,
+    49,
+    97,
+    109,
+    157,
+    169,
+    217,
+    241,
+    289,
+    313,
+    361,
+    385
+  ],
+  "thumb_mae_avg": 0.87391,
+  "thumb_mae_peak": 0.9538,
+  "thumb_peak_frame": "B_0432"
+}

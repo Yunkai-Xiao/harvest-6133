@@ -1,0 +1,21 @@
+{
+  "file": "S02.mp4",
+  "frames": 60,
+  "fps": 24,
+  "seconds": 2.5,
+  "h264": "yuv420p",
+  "dimensions": [
+    640,
+    360
+  ],
+  "audio_streams": 0,
+  "continuous_pts": true,
+  "bits_per_second": 637002,
+  "first_keyframes": [
+    1,
+    49
+  ],
+  "thumb_mae_avg": 2.30727,
+  "thumb_mae_peak": 2.57993,
+  "thumb_peak_frame": "B_0096"
+}

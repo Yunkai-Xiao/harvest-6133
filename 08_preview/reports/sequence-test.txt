@@ -1,0 +1,4 @@
+Withheld S04/B_0200.png in an isolated directory. Exit 1
+ValueError: Missing frame 200 at S04/B_0200.png
+Restored frame. Exit 0
+7 shots, 432 consecutive RGB16 PNG frames

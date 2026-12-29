@@ -1,0 +1,4 @@
+* -text
+*.png -diff -merge
+*.blend -diff -merge
+*.mp4 -diff -merge
