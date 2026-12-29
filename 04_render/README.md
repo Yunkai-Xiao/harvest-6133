@@ -1,0 +1,1 @@
+本目录的 432 张 16 位 PNG 按 S01 至 S07 分镜存放在[完整版](https://github.com/Yunkai-Xiao/harvest-6133/tree/fc5faf92bfbce4bcbc9e9856cae507487793ac54/04_render)。也可按镜头下载[分卷](https://github.com/Yunkai-Xiao/harvest-6133/releases/tag/v1.0.0)。
